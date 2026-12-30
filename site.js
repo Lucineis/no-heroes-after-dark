@@ -15,19 +15,14 @@ function flip(){const t=$("#thirteen"),r=t.getBoundingClientRect(),there=r.top<i
  if(!still){B.classList.remove("flick");void B.offsetWidth;B.classList.add("flick");setTimeout(()=>B.classList.remove("flick"),520)}draw&&draw(performance.now(),true)}
 label();
 
-// the skyline, and twelve years of rain
-let draw;(()=>{const c=$("#city"),x=c.getContext("2d");let w,h,on=true,L=[],W=[];
- let s=7;const R=()=>(s=(s*16807)%2147483647)/2147483647;
+// twelve years of rain, and two searchlights, over the painting
+let draw;(()=>{const c=$("#city"),x=c.getContext("2d");let w,h,on=true;
  const P=Array.from({length:110},()=>[Math.random(),Math.random(),.5+Math.random()]);
- function size(){const d=Math.min(2,devicePixelRatio||1);w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0);s=7;L=[];W=[];
-  for(let q=0;q<2;q++)for(let X=-20;X<w+20;){const bw=(q?46:34)+R()*(q?54:46),bh=h*((q?.2:.38)+R()*(q?.24:.34));L.push([q,X,bw,bh,R()]);
-   for(let a=X+8;a<X+bw-9;a+=12)for(let b=h-bh+16;b<h-60;b+=17)if(R()<(q?.30:.16))W.push([a,b,R(),q]);X+=bw+(q?8:-4)*R()}}
+ function size(){const d=Math.min(2,devicePixelRatio||1);w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0)}
  size();addEventListener("resize",()=>{if(c.clientWidth!==w||Math.abs(c.clientHeight-h)>120){size();still&&draw(0,true)}});
- draw=(t,once)=>{if(!on&&!once)return;const g=x.createLinearGradient(0,0,0,h);dark?(g.addColorStop(0,"#020105"),g.addColorStop(1,"#0a0714")):(g.addColorStop(0,"#0d0822"),g.addColorStop(.6,"#2b1350"),g.addColorStop(1,"#7a2560"));x.fillStyle=g;x.fillRect(0,0,w,h);
-  if(!dark)for(const[p,o,col]of[[.18,0,"150,170,255"],[.82,2.4,"255,150,205"]]){const a=-1.57+Math.sin(t*.00022+o)*.42,X=w*p;x.beginPath();x.moveTo(X,h);x.lineTo(X+Math.cos(a-.07)*h*1.5,h+Math.sin(a-.07)*h*1.5);x.lineTo(X+Math.cos(a+.07)*h*1.5,h+Math.sin(a+.07)*h*1.5);x.fillStyle=`rgba(${col},.10)`;x.fill()}
-  for(const q of[0,1]){x.fillStyle=dark?(q?"#040309":"#07050f"):(q?"#0b0619":"#1a0d36");for(const[z,X,bw,bh,r]of L)if(z===q){x.fillRect(X,h-bh,bw,bh);if(r>.45)x.fillRect(X+bw*.22,h-bh-14,bw*.56,15);if(r>.72)x.fillRect(X+bw*.46,h-bh-44,3,32)}
-   if(!dark)for(const[a,b,r,z]of W)if(z===q){x.globalAlpha=(z?.85:.42)*(r>.93?.5+.5*Math.sin(t*.002+r*900):1);x.fillStyle=r<.6?"#ffcf7a":r<.82?"#ff7fb6":"#7fd4ff";x.fillRect(a,b,5,8)}x.globalAlpha=1}
-  x.strokeStyle=dark?"rgba(150,150,190,.22)":"rgba(205,215,255,.34)";x.lineWidth=1;x.beginPath();for(const[a,b,v]of P){const Y=((b+t*.00075*v)%1.1-.05)*h,X=((a-t*.00009*v)%1+1)%1*w;x.moveTo(X,Y);x.lineTo(X-3*v,Y+20*v)}x.stroke();
+ draw=(t,once)=>{if(!on&&!once)return;x.clearRect(0,0,w,h);
+  if(!dark)for(const[p,o,col]of[[.18,0,"150,170,255"],[.82,2.4,"255,150,205"]]){const a=-1.57+Math.sin(t*.00022+o)*.42,X=w*p;x.beginPath();x.moveTo(X,h);x.lineTo(X+Math.cos(a-.07)*h*1.5,h+Math.sin(a-.07)*h*1.5);x.lineTo(X+Math.cos(a+.07)*h*1.5,h+Math.sin(a+.07)*h*1.5);x.fillStyle=`rgba(${col},.07)`;x.fill()}
+  x.strokeStyle=dark?"rgba(150,150,190,.22)":"rgba(215,220,255,.4)";x.lineWidth=1;x.beginPath();for(const[a,b,v]of P){const Y=((b+t*.00075*v)%1.1-.05)*h,X=((a-t*.00009*v)%1+1)%1*w;x.moveTo(X,Y);x.lineTo(X-3*v,Y+20*v)}x.stroke();
   if(!still&&!once)requestAnimationFrame(draw)};
  new IntersectionObserver(e=>{const was=on;on=e[0].isIntersecting;if(on&&!was&&!still)requestAnimationFrame(draw)}).observe(c);still?draw(0,true):requestAnimationFrame(draw)})();
 
