@@ -133,21 +133,21 @@ window.MOODS={
  cry:["Ruin me","Have something nice ready for afterward.",["cyrus","everett","simon","crispin"]]
 };
 window.PLACES=[
- {id:"stellan",x:77,y:122,name:"The Nocturne",text:"A black-and-gold hotel in the Dim. He's got the top three floors, a piano that nobody plays, and one locked room. He says that it's full of paint."},
- {id:"laurent",x:135,y:205,name:"The Alabaster, floor 41",text:"White carpets, white walls, white lilies. It looks as though nobody's ever lived there. Rule number seven is crumbs."},
- {id:"beau",x:200,y:100,name:"The Marquee, floor 99",text:"Gold taps and glass walls. There's a public tour at two o'clock. The front door locks from the outside."},
- {id:"simon",x:200,y:304,name:"The Marquee, floor 13",text:"There isn't one. The elevator goes from twelve to fourteen. There isn't a button for it, and nobody can hear a typewriter."},
- {id:"julian",x:263,y:150,name:"Number One, Harrow Square",text:"Sixty-six floors of black marble. At the top there's a chess game in progress, and a perfect model of the whole city, with working lights."},
- {id:"dash",x:322,y:196,name:"The Grand Prescott",text:"All mirrors, white fur and gold taps. There are eleven vacuum cleaners in the hall closet. People will come to the door."},
- {id:"cyrus",x:366,y:258,name:"The mattress factory",text:"The top floor's one enormous room, and it's all bed. Four hundred pillows, a glass roof with the rain on it, and a sheep."},
- {id:"micah",x:52,y:346,name:"The Orpheum Central Library",text:"Condemned, beautiful and leaking. There are two million books upstairs, and carp in Geography. Please return things on time."},
- {id:"alfie",x:135,y:366,name:"The Palace Theater",text:"He sleeps in the prop room, between the swords and the paper moons. The mirror's got a sheet over it. The bath's got a penguin in it."},
- {id:"francis",x:262,y:374,name:"Golden Plaza",text:"Four gold statues and an excellent view of the taxi rank. If you're there between midnight and dawn, count them."},
- {id:"sam",x:318,y:346,name:"Glow & Sons, Tinsel Street",text:"Sign repair. There aren't any sons. Behind the shop, hundreds of dead signs are stacked up in the weeds, and lately they've been coming on."},
- {id:"wade",x:372,y:392,name:"The gym on Pier Street",text:"One bed, one chair, one cup, and a crate of oranges. The radio's the only nice thing that he owns. It's always on your show."},
- {id:"everett",x:110,y:462,name:"The Understudy",text:"Eleven steps down. Heroes and villains drink here on Mondays, with their masks on. Weapons go in the bucket. The sign says NO MONOLOGUES."},
- {id:"finn",x:215,y:500,name:"The Lost Property Office",text:"A closed-down station with miles of shelves. Ten thousand umbrellas, one tuba, and rows of glowing jam jars. Your hiccups are under H."},
- {id:"crispin",x:338,y:484,name:"The old aquarium",text:"Everything glows violet. There's a waiting room with a fern in it, and a sign: THE DOCTOR WILL SEE THROUGH YOU NOW."}
+ {id:"stellan",x:58,y:112,name:"The Nocturne",text:"A black-and-gold hotel in the Dim. He's got the top three floors, a piano that nobody plays, and one locked room. He says that it's full of paint."},
+ {id:"laurent",x:130,y:122,name:"The Alabaster, floor 41",text:"White carpets, white walls, white lilies. It looks as though nobody's ever lived there. Rule number seven is crumbs."},
+ {id:"beau",x:201,y:60,name:"The Marquee, floor 99",text:"Gold taps and glass walls. There's a public tour at two o'clock. The front door locks from the outside."},
+ {id:"simon",x:201,y:119,name:"The Marquee, floor 13",text:"There isn't one. The elevator goes from twelve to fourteen. There isn't a button for it, and nobody can hear a typewriter."},
+ {id:"julian",x:277,y:122,name:"Number One, Harrow Square",text:"Sixty-six floors of black marble. At the top there's a chess game in progress, and a perfect model of the whole city, with working lights."},
+ {id:"dash",x:357,y:90,name:"The Grand Prescott",text:"All mirrors, white fur and gold taps. There are eleven vacuum cleaners in the hall closet. People will come to the door."},
+ {id:"cyrus",x:348,y:230,name:"The mattress factory",text:"The top floor's one enormous room, and it's all bed. Four hundred pillows, a glass roof with the rain on it, and a sheep."},
+ {id:"micah",x:38,y:285,name:"The Orpheum Central Library",text:"Condemned, beautiful and leaking. There are two million books upstairs, and carp in Geography. Please return things on time."},
+ {id:"alfie",x:113,y:290,name:"The Palace Theater",text:"He sleeps in the prop room, between the swords and the paper moons. The mirror's got a sheet over it. The bath's got a penguin in it."},
+ {id:"francis",x:189,y:272,name:"Golden Plaza",text:"Four gold statues and an excellent view of the taxi rank. If you're there between midnight and dawn, count them."},
+ {id:"sam",x:265,y:300,name:"Glow & Sons, Tinsel Street",text:"Sign repair. There aren't any sons. Behind the shop, hundreds of dead signs are stacked up in the weeds, and lately they've been coming on."},
+ {id:"wade",x:350,y:309,name:"The gym on Pier Street",text:"One bed, one chair, one cup, and a crate of oranges. The radio's the only nice thing that he owns. It's always on your show."},
+ {id:"everett",x:76,y:440,name:"The Understudy",text:"Eleven steps down. Heroes and villains drink here on Mondays, with their masks on. Weapons go in the bucket. The sign says NO MONOLOGUES."},
+ {id:"finn",x:206,y:436,name:"The Lost Property Office",text:"A closed-down station with miles of shelves. Ten thousand umbrellas, one tuba, and rows of glowing jam jars. Your hiccups are under H."},
+ {id:"crispin",x:357,y:440,name:"The old aquarium",text:"Everything glows violet. There's a waiting room with a fern in it, and a sign: THE DOCTOR WILL SEE THROUGH YOU NOW."}
 ];
 window.PAGES=[
  ["stellan","Why does he always turn up first?","He stole the page with your death on it, and then he picked a fight with you six blocks away so that you'd never arrive. He's done it twenty times."],

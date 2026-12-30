@@ -56,7 +56,6 @@ for(const k in MOODS){const b=document.createElement("button");b.dataset.k=k;b.t
 
 const NS="http://www.w3.org/2000/svg",ms=$("#mapsvg");
 const press=(g,f)=>{g.setAttribute("role","button");g.setAttribute("tabindex","0");g.addEventListener("click",f);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();f()}})};
-{let s=11;const R=()=>(s=(s*16807)%2147483647)/2147483647;let o="";for(const[a,b,t]of[[52,102,176],[118,152,214],[174,226,138],[244,282,160],[304,340,204]])for(let X=a;X<b-3;X+=9)for(let Y=t;Y<336;Y+=13)if(R()<.42)o+=`<rect x="${X}" y="${Y}" width="4" height="6" opacity="${(.35+R()*.5).toFixed(2)}"/>`;$("#lit").innerHTML=o}
 function place(p){ms.querySelectorAll(".pin").forEach(g=>g.setAttribute("aria-pressed",g.dataset.id===p.id));const m=by(p.id),b=$(".place");b.style.setProperty("--c",m.color);b.innerHTML=`<h3>${p.name}</h3><p>${p.text}</p><button class="meet" data-man="${m.id}">Meet ${m.name}</button>`}
 for(const p of PLACES){const g=document.createElementNS(NS,"g");g.setAttribute("class","pin");g.dataset.id=p.id;g.setAttribute("aria-label",p.name);g.setAttribute("transform",`translate(${p.x} ${p.y})`);g.style.setProperty("--c",by(p.id).color);g.innerHTML='<circle r="22" fill="transparent"/><circle class="h" r="15"/><path class="w" d="M-6 8V-3a6 6 0 0112 0V8z"/>';press(g,()=>place(p));ms.append(g)}
 place(PLACES[0]);

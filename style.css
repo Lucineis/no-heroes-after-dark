@@ -66,7 +66,6 @@ dt{font:400 1.35rem/1.2 Lime,serif;color:var(--gold);margin-bottom:4px}dd{color:
 
 .mapbox{display:grid;gap:24px;margin-top:28px}@media(min-width:860px){.mapbox{grid-template-columns:minmax(0,480px) 1fr;gap:52px;align-items:center}}
 #mapsvg{width:100%;border:2px solid var(--brass)}
-.lit rect{fill:#ffd27a}.dark .lit{opacity:.06}.dark .sky{fill:#07050f}.dark #mapsvg .far{fill:#0c0818}.dark .sign{opacity:.12}
 .pin{cursor:pointer}.pin .h{fill:var(--c);opacity:.3}.pin .w{fill:var(--c)}.pin[aria-pressed=true] .h{opacity:.75}.pin[aria-pressed=true] .w{fill:#fff}
 .pin:focus{outline:none}.pin:focus-visible .h{stroke:#fff;stroke-width:3;opacity:.8}
 .place{min-height:236px}.place h3,.webtext h3{font:400 1.8rem/1.15 Lime,serif;margin-bottom:.4em;color:var(--c,var(--gold))}.place p{max-width:48ch}
@@ -135,3 +134,7 @@ dialog::backdrop{background:#000}
 .hero .wrap{padding-bottom:max(30svh,170px)}
 .hero h1{filter:drop-shadow(0 0 16px #0b0818)}.tag{text-shadow:0 0 6px #0b0818,0 0 14px #0b0818,0 0 20px rgba(255,190,90,.5)}
 @media(min-width:760px){.hero .scene{object-position:50% 40%}h1{font-size:min(13vw,20svh,8.6rem)}}
+
+/* painted map */
+#mapsvg image{transition:filter .25s}.dark #mapsvg image{filter:brightness(.22) saturate(.35)}
+.pin .h{fill:#0b0818;opacity:.82;stroke:var(--c);stroke-width:2.5}.pin[aria-pressed=true] .h{fill:var(--c);opacity:1;stroke:#fff}.pin[aria-pressed=true] .w{fill:#0b0818}.pin:focus-visible .h{opacity:1}
