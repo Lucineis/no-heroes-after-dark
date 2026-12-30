@@ -41,7 +41,7 @@ function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();
  ${link?`<a class="go" href="${encodeURI(link)}" target="_blank" rel="noopener">Play ${m.name}</a>`:""}
  <p class="said">"${m.quote}"</p>
  ${dark?`<div class="leak"><b>${pg[1]}</b>${pg[2]}</div>`:""}
- <h3>Who you are</h3><p>${m.you}.</p><p>Luci plays ${g.name}. ${g.job}. ${g.look}. Her pet is ${g.pet}.</p>
+
  <h3>His pet</h3><p>${m.pet.replace(/[.]?$/,m.pet.endsWith('"')?"":".")}</p>
  <h3>Where to find him</h3><p>${pl.name}. ${pl.text}</p>
  <h3>Ten nights with ${m.name}</h3><ol class="prog">${PROGRAM[m.id].map(p=>`<li><div><b>${p[0]}</b><span>${p[1][0].toUpperCase()+p[1].slice(1)}</span></div></li>`).join("")}</ol>
