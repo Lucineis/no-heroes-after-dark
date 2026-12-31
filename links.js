@@ -6,7 +6,7 @@ window.BOT_LINKS = {
   finn: "",
   julian: "",
   crispin: "",
-  wade: "",
+  holt: "",
   everett: "",
   alfie: "",
   simon: "",
