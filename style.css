@@ -138,3 +138,6 @@ dialog::backdrop{background:#000}
 /* painted map */
 #mapsvg image{transition:filter .25s}.dark #mapsvg image{filter:brightness(.22) saturate(.35)}
 .pin .h{fill:#0b0818;opacity:.82;stroke:var(--c);stroke-width:2.5}.pin[aria-pressed=true] .h{fill:var(--c);opacity:1;stroke:#fff}.pin[aria-pressed=true] .w{fill:#0b0818}.pin:focus-visible .h{opacity:1}
+
+/* the painted bottle, straight off the bar */
+.tobar>img{flex:none;width:auto;height:124px;margin:0 0 -1px;border:0;border-radius:0;box-shadow:none;background:none;filter:drop-shadow(0 3px 5px #0007);transition:transform .25s}.tobar:hover>img{transform:rotate(-5deg) translateY(-4px)}
